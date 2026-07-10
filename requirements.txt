@@ -1,0 +1,13 @@
+# Verified environment (see manuscript Section 3.4.4):
+#   Python 3.11, Windows 11, Intel i7-12700H, 16GB RAM
+#
+# Install with:
+#   pip install -r requirements.txt
+
+numpy>=1.24
+scipy>=1.11
+scikit-learn>=1.8
+xgboost>=3.2
+lightgbm>=4.6
+pandas>=2.0
+matplotlib>=3.7

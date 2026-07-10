@@ -1,0 +1,50 @@
+{
+  "A_R1_GLM": {
+    "acc": 91.7
+  },
+  "A_R1_RandomForest": {
+    "acc": 99.71
+  },
+  "A_R1_XGBoost": {
+    "acc": 99.87
+  },
+  "A_R1_LightGBM": {
+    "acc": 99.53
+  },
+  "A_R2_GLM": {
+    "acc": 90.07
+  },
+  "A_R2_RandomForest": {
+    "acc": 98.08
+  },
+  "A_R2_XGBoost": {
+    "acc": 96.94
+  },
+  "A_R2_LightGBM": {
+    "acc": 97.38
+  },
+  "B_R1_GLM": {
+    "acc": 97.46
+  },
+  "B_R1_RandomForest": {
+    "acc": 99.98
+  },
+  "B_R1_XGBoost": {
+    "acc": 99.7
+  },
+  "B_R1_LightGBM": {
+    "acc": 99.98
+  },
+  "B_R2_GLM": {
+    "acc": 95.96
+  },
+  "B_R2_RandomForest": {
+    "acc": 98.68
+  },
+  "B_R2_XGBoost": {
+    "acc": 98.55
+  },
+  "B_R2_LightGBM": {
+    "acc": 98.61
+  }
+}
