@@ -1,0 +1,11 @@
+python 3.11.1
+platform Windows-10-10.0.26300-SP0
+machine AMD64
+cpu_count 8
+numpy 2.4.6
+pandas 3.0.1
+scipy 1.17.1
+sklearn 1.8.0
+xgboost 3.2.0
+lightgbm 4.6.0
+matplotlib 3.10.8

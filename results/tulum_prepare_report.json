@@ -1,0 +1,2608 @@
+{
+ "params": {
+  "first_day": "2009-09-26",
+  "last_day": "2010-03-12",
+  "min_events": 2000,
+  "min_label": 0.3,
+  "max_label": 0.97,
+  "max_silent_h": 12.0
+ },
+ "test_start": "2010-02-07",
+ "n_events": 1572812,
+ "motion_events": 1535723,
+ "motion_events_dropped_unreadable_value": 2817,
+ "label_diagnostics": {
+  "orphan_end_ignored": 6,
+  "begin_while_open_closed_earlier": 7,
+  "begub_read_as_begin": 1,
+  "unclosed_at_end": 0,
+  "labelled_hours": 2873.2,
+  "overlap_share_of_labelled_time": 0.0665,
+  "top_overlap_combinations_hours": [
+   [
+    [
+     "Enter_Home",
+     "Sleeping_in_Bed"
+    ],
+    64.1
+   ],
+   [
+    [
+     "Sleeping_in_Bed",
+     "Work_Bedroom_2"
+    ],
+    37.3
+   ],
+   [
+    [
+     "Bathing",
+     "Sleeping_in_Bed"
+    ],
+    10.7
+   ],
+   [
+    [
+     "Enter_Home",
+     "Work_Bedroom_1"
+    ],
+    10.2
+   ],
+   [
+    [
+     "Cook_Lunch",
+     "Eat_Breakfast"
+    ],
+    10.0
+   ],
+   [
+    [
+     "Bathing",
+     "Work_Bedroom_2"
+    ],
+    7.4
+   ],
+   [
+    [
+     "Enter_Home",
+     "Work_LivingRm"
+    ],
+    4.9
+   ],
+   [
+    [
+     "Watch_TV",
+     "Work_Bedroom_2"
+    ],
+    4.4
+   ],
+   [
+    [
+     "Enter_Home",
+     "Watch_TV"
+    ],
+    4.2
+   ],
+   [
+    [
+     "Bed_Toilet_Transition",
+     "Sleeping_in_Bed"
+    ],
+    3.9
+   ],
+   [
+    [
+     "Bathing",
+     "Personal_Hygiene"
+    ],
+    2.8
+   ],
+   [
+    [
+     "Sleeping_in_Bed",
+     "Watch_TV"
+    ],
+    2.1
+   ]
+  ]
+ },
+ "classes": [
+  "Other",
+  "Bathing",
+  "Bed_Toilet_Transition",
+  "Cook_Breakfast",
+  "Cook_Lunch",
+  "Eat_Breakfast",
+  "Eating",
+  "Enter_Home",
+  "Group_Meeting",
+  "Leave_Home",
+  "Meal_Preparation",
+  "Personal_Hygiene",
+  "Sleeping_in_Bed",
+  "Snack",
+  "Wash_Dishes",
+  "Watch_TV",
+  "Work_Bedroom_1",
+  "Work_Bedroom_2",
+  "Work_LivingRm",
+  "Work_Table",
+  "Yoga"
+ ],
+ "n_days_total": 236,
+ "n_days_usable": 127,
+ "runs": [
+  {
+   "start": "2009-09-26",
+   "end": "2009-10-01",
+   "days": 6
+  },
+  {
+   "start": "2009-10-03",
+   "end": "2009-10-15",
+   "days": 13
+  },
+  {
+   "start": "2009-10-17",
+   "end": "2009-11-05",
+   "days": 20
+  },
+  {
+   "start": "2009-11-08",
+   "end": "2009-11-18",
+   "days": 11
+  },
+  {
+   "start": "2009-11-20",
+   "end": "2009-11-28",
+   "days": 9
+  },
+  {
+   "start": "2009-11-30",
+   "end": "2009-12-01",
+   "days": 2
+  },
+  {
+   "start": "2009-12-03",
+   "end": "2010-01-06",
+   "days": 35
+  },
+  {
+   "start": "2010-02-07",
+   "end": "2010-02-20",
+   "days": 14
+  },
+  {
+   "start": "2010-02-23",
+   "end": "2010-02-25",
+   "days": 3
+  },
+  {
+   "start": "2010-02-27",
+   "end": "2010-03-12",
+   "days": 14
+  }
+ ],
+ "excluded_days_inside_period": {
+  "2009-10-02": [
+   "few_events",
+   "label_share",
+   "silent_stretch"
+  ],
+  "2009-10-16": [
+   "few_events",
+   "label_share",
+   "silent_stretch"
+  ],
+  "2009-11-06": [
+   "label_share"
+  ],
+  "2009-11-07": [
+   "few_events",
+   "label_share",
+   "silent_stretch"
+  ],
+  "2009-11-19": [
+   "label_share"
+  ],
+  "2009-11-29": [
+   "silent_stretch"
+  ],
+  "2009-12-02": [
+   "few_events",
+   "label_share",
+   "silent_stretch"
+  ],
+  "2010-02-21": [
+   "few_events",
+   "label_share",
+   "silent_stretch"
+  ],
+  "2010-02-22": [
+   "label_share"
+  ],
+  "2010-02-26": [
+   "label_share"
+  ]
+ },
+ "n_excluded_before_or_after_period": 99,
+ "split": {
+  "train_seconds": 8294400,
+  "test_seconds": 2678400,
+  "train_days": 96,
+  "test_days": 31,
+  "train_transitions": 16446,
+  "test_transitions": 6739,
+  "persistence_accuracy_test": 0.997484,
+  "persistence_accuracy_train": 0.998017,
+  "transitions_per_test_day": 217.4
+ },
+ "class_seconds": {
+  "Other": {
+   "train": 2223899,
+   "test": 638450
+  },
+  "Bathing": {
+   "train": 71089,
+   "test": 15763
+  },
+  "Bed_Toilet_Transition": {
+   "train": 11797,
+   "test": 2403
+  },
+  "Cook_Breakfast": {
+   "train": 0,
+   "test": 0
+  },
+  "Cook_Lunch": {
+   "train": 0,
+   "test": 0
+  },
+  "Eat_Breakfast": {
+   "train": 0,
+   "test": 0
+  },
+  "Eating": {
+   "train": 185088,
+   "test": 43681
+  },
+  "Enter_Home": {
+   "train": 120,
+   "test": 40932
+  },
+  "Group_Meeting": {
+   "train": 0,
+   "test": 0
+  },
+  "Leave_Home": {
+   "train": 2238,
+   "test": 98
+  },
+  "Meal_Preparation": {
+   "train": 166926,
+   "test": 69702
+  },
+  "Personal_Hygiene": {
+   "train": 121055,
+   "test": 42738
+  },
+  "Sleeping_in_Bed": {
+   "train": 3194537,
+   "test": 1058307
+  },
+  "Snack": {
+   "train": 0,
+   "test": 0
+  },
+  "Wash_Dishes": {
+   "train": 16292,
+   "test": 5992
+  },
+  "Watch_TV": {
+   "train": 600041,
+   "test": 139306
+  },
+  "Work_Bedroom_1": {
+   "train": 262022,
+   "test": 353078
+  },
+  "Work_Bedroom_2": {
+   "train": 867881,
+   "test": 88007
+  },
+  "Work_LivingRm": {
+   "train": 418264,
+   "test": 154005
+  },
+  "Work_Table": {
+   "train": 133446,
+   "test": 25938
+  },
+  "Yoga": {
+   "train": 19705,
+   "test": 0
+  }
+ },
+ "classes_unseen_in_train_but_in_test": {},
+ "test_transitions_into_unseen_class": 0,
+ "top_test_transition_pairs": [
+  [
+   "Work_Bedroom_1",
+   "Other",
+   562
+  ],
+  [
+   "Other",
+   "Meal_Preparation",
+   559
+  ],
+  [
+   "Meal_Preparation",
+   "Other",
+   558
+  ],
+  [
+   "Other",
+   "Work_Bedroom_1",
+   551
+  ],
+  [
+   "Watch_TV",
+   "Other",
+   389
+  ],
+  [
+   "Other",
+   "Watch_TV",
+   379
+  ],
+  [
+   "Other",
+   "Work_Bedroom_2",
+   313
+  ],
+  [
+   "Work_Bedroom_2",
+   "Other",
+   310
+  ],
+  [
+   "Other",
+   "Work_LivingRm",
+   293
+  ],
+  [
+   "Work_LivingRm",
+   "Other",
+   290
+  ]
+ ],
+ "share_of_test_transitions_into_Other_or_out_of_Other": 0.859,
+ "days": [
+  {
+   "date": "2009-04-02",
+   "events": 4207,
+   "silent_h": 5.17,
+   "label_share": 0.149,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-03",
+   "events": 3823,
+   "silent_h": 7.3,
+   "label_share": 0.175,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-06",
+   "events": 4463,
+   "silent_h": 7.21,
+   "label_share": 0.168,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-07",
+   "events": 6382,
+   "silent_h": 7.21,
+   "label_share": 0.213,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-08",
+   "events": 3859,
+   "silent_h": 7.03,
+   "label_share": 0.158,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-09",
+   "events": 2170,
+   "silent_h": 7.47,
+   "label_share": 0.098,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-10",
+   "events": 3677,
+   "silent_h": 7.29,
+   "label_share": 0.156,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-13",
+   "events": 3162,
+   "silent_h": 7.13,
+   "label_share": 0.103,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-14",
+   "events": 4475,
+   "silent_h": 7.14,
+   "label_share": 0.155,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-15",
+   "events": 4265,
+   "silent_h": 7.17,
+   "label_share": 0.186,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-16",
+   "events": 4237,
+   "silent_h": 7.11,
+   "label_share": 0.179,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-17",
+   "events": 6214,
+   "silent_h": 7.4,
+   "label_share": 0.285,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-20",
+   "events": 3559,
+   "silent_h": 6.92,
+   "label_share": 0.188,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-21",
+   "events": 4551,
+   "silent_h": 7.11,
+   "label_share": 0.155,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-22",
+   "events": 2754,
+   "silent_h": 7.36,
+   "label_share": 0.083,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-23",
+   "events": 3285,
+   "silent_h": 7.2,
+   "label_share": 0.183,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-24",
+   "events": 2013,
+   "silent_h": 7.23,
+   "label_share": 0.077,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-27",
+   "events": 3290,
+   "silent_h": 7.0,
+   "label_share": 0.13,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-28",
+   "events": 6434,
+   "silent_h": 7.15,
+   "label_share": 0.306,
+   "usable": false,
+   "reasons": [
+    "outside_period"
+   ]
+  },
+  {
+   "date": "2009-04-29",
+   "events": 4928,
+   "silent_h": 7.13,
+   "label_share": 0.182,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-04-30",
+   "events": 3800,
+   "silent_h": 7.06,
+   "label_share": 0.179,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-01",
+   "events": 3315,
+   "silent_h": 7.26,
+   "label_share": 0.143,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-04",
+   "events": 2162,
+   "silent_h": 7.13,
+   "label_share": 0.313,
+   "usable": false,
+   "reasons": [
+    "outside_period"
+   ]
+  },
+  {
+   "date": "2009-05-05",
+   "events": 4455,
+   "silent_h": 7.04,
+   "label_share": 0.26,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-06",
+   "events": 4999,
+   "silent_h": 7.19,
+   "label_share": 0.204,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-07",
+   "events": 7806,
+   "silent_h": 7.0,
+   "label_share": 0.223,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-08",
+   "events": 5797,
+   "silent_h": 7.32,
+   "label_share": 0.212,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-11",
+   "events": 6474,
+   "silent_h": 7.06,
+   "label_share": 0.162,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-12",
+   "events": 4733,
+   "silent_h": 7.27,
+   "label_share": 0.2,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-13",
+   "events": 2580,
+   "silent_h": 7.23,
+   "label_share": 0.081,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-18",
+   "events": 11049,
+   "silent_h": 0.01,
+   "label_share": 0.217,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-19",
+   "events": 6348,
+   "silent_h": 0.0,
+   "label_share": 0.119,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-20",
+   "events": 5911,
+   "silent_h": 0.0,
+   "label_share": 0.213,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-21",
+   "events": 5344,
+   "silent_h": 0.0,
+   "label_share": 0.062,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-22",
+   "events": 7928,
+   "silent_h": 0.06,
+   "label_share": 0.128,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-25",
+   "events": 9841,
+   "silent_h": 0.01,
+   "label_share": 0.203,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-26",
+   "events": 5415,
+   "silent_h": 0.0,
+   "label_share": 0.071,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-27",
+   "events": 5223,
+   "silent_h": 0.0,
+   "label_share": 0.098,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-28",
+   "events": 6506,
+   "silent_h": 0.0,
+   "label_share": 0.081,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-05-29",
+   "events": 4534,
+   "silent_h": 0.01,
+   "label_share": 0.094,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-01",
+   "events": 7305,
+   "silent_h": 0.07,
+   "label_share": 0.145,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-02",
+   "events": 4205,
+   "silent_h": 0.0,
+   "label_share": 0.058,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-03",
+   "events": 3031,
+   "silent_h": 0.0,
+   "label_share": 0.026,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-04",
+   "events": 4961,
+   "silent_h": 0.0,
+   "label_share": 0.044,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-05",
+   "events": 5608,
+   "silent_h": 0.03,
+   "label_share": 0.068,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-08",
+   "events": 12747,
+   "silent_h": 0.05,
+   "label_share": 0.224,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-09",
+   "events": 5047,
+   "silent_h": 0.0,
+   "label_share": 0.095,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-10",
+   "events": 6001,
+   "silent_h": 0.0,
+   "label_share": 0.066,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-11",
+   "events": 4387,
+   "silent_h": 0.0,
+   "label_share": 0.068,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-12",
+   "events": 9513,
+   "silent_h": 0.06,
+   "label_share": 0.091,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-16",
+   "events": 6154,
+   "silent_h": 0.02,
+   "label_share": 0.14,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-17",
+   "events": 4938,
+   "silent_h": 0.0,
+   "label_share": 0.095,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-18",
+   "events": 6431,
+   "silent_h": 0.0,
+   "label_share": 0.064,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-19",
+   "events": 2655,
+   "silent_h": 0.08,
+   "label_share": 0.018,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-22",
+   "events": 4978,
+   "silent_h": 0.08,
+   "label_share": 0.204,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-23",
+   "events": 4925,
+   "silent_h": 0.0,
+   "label_share": 0.08,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-24",
+   "events": 4761,
+   "silent_h": 0.0,
+   "label_share": 0.032,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-25",
+   "events": 7581,
+   "silent_h": 0.0,
+   "label_share": 0.107,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-26",
+   "events": 6682,
+   "silent_h": 0.02,
+   "label_share": 0.042,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-06-29",
+   "events": 5833,
+   "silent_h": 0.05,
+   "label_share": 0.327,
+   "usable": false,
+   "reasons": [
+    "outside_period"
+   ]
+  },
+  {
+   "date": "2009-06-30",
+   "events": 6624,
+   "silent_h": 0.0,
+   "label_share": 0.051,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-01",
+   "events": 4673,
+   "silent_h": 0.0,
+   "label_share": 0.031,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-02",
+   "events": 6771,
+   "silent_h": 0.0,
+   "label_share": 0.045,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-03",
+   "events": 7598,
+   "silent_h": 0.05,
+   "label_share": 0.004,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-06",
+   "events": 3913,
+   "silent_h": 0.03,
+   "label_share": 0.061,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-07",
+   "events": 5629,
+   "silent_h": 0.0,
+   "label_share": 0.097,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-08",
+   "events": 5395,
+   "silent_h": 0.0,
+   "label_share": 0.083,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-09",
+   "events": 7484,
+   "silent_h": 0.0,
+   "label_share": 0.099,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-10",
+   "events": 8244,
+   "silent_h": 0.07,
+   "label_share": 0.052,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-13",
+   "events": 13820,
+   "silent_h": 0.0,
+   "label_share": 0.187,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-14",
+   "events": 5142,
+   "silent_h": 0.0,
+   "label_share": 0.047,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-15",
+   "events": 5426,
+   "silent_h": 0.0,
+   "label_share": 0.095,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-16",
+   "events": 6239,
+   "silent_h": 0.0,
+   "label_share": 0.06,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-17",
+   "events": 2430,
+   "silent_h": 0.02,
+   "label_share": 0.0,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-20",
+   "events": 9114,
+   "silent_h": 0.06,
+   "label_share": 0.313,
+   "usable": false,
+   "reasons": [
+    "outside_period"
+   ]
+  },
+  {
+   "date": "2009-07-21",
+   "events": 7245,
+   "silent_h": 0.0,
+   "label_share": 0.076,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-22",
+   "events": 7125,
+   "silent_h": 0.0,
+   "label_share": 0.128,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-23",
+   "events": 9757,
+   "silent_h": 0.0,
+   "label_share": 0.128,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-24",
+   "events": 8379,
+   "silent_h": 0.04,
+   "label_share": 0.198,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-27",
+   "events": 9430,
+   "silent_h": 0.04,
+   "label_share": 0.243,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-28",
+   "events": 5928,
+   "silent_h": 0.0,
+   "label_share": 0.095,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-29",
+   "events": 5426,
+   "silent_h": 0.0,
+   "label_share": 0.092,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-30",
+   "events": 8553,
+   "silent_h": 0.0,
+   "label_share": 0.138,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-07-31",
+   "events": 12856,
+   "silent_h": 0.07,
+   "label_share": 0.059,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-09-25",
+   "events": 6964,
+   "silent_h": 12.83,
+   "label_share": 0.272,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "label_share",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2009-09-26",
+   "events": 9825,
+   "silent_h": 2.29,
+   "label_share": 0.679,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-09-27",
+   "events": 15035,
+   "silent_h": 1.61,
+   "label_share": 0.636,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-09-28",
+   "events": 10892,
+   "silent_h": 2.05,
+   "label_share": 0.349,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-09-29",
+   "events": 9637,
+   "silent_h": 2.45,
+   "label_share": 0.58,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-09-30",
+   "events": 8735,
+   "silent_h": 2.53,
+   "label_share": 0.641,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-01",
+   "events": 5841,
+   "silent_h": 2.48,
+   "label_share": 0.599,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-02",
+   "events": 34,
+   "silent_h": 23.07,
+   "label_share": 1.0,
+   "usable": false,
+   "reasons": [
+    "few_events",
+    "label_share",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2009-10-03",
+   "events": 14199,
+   "silent_h": 4.64,
+   "label_share": 0.594,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-04",
+   "events": 8868,
+   "silent_h": 1.61,
+   "label_share": 0.839,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-05",
+   "events": 9938,
+   "silent_h": 2.54,
+   "label_share": 0.676,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-06",
+   "events": 7486,
+   "silent_h": 3.55,
+   "label_share": 0.542,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-07",
+   "events": 7062,
+   "silent_h": 0.0,
+   "label_share": 0.691,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-08",
+   "events": 7400,
+   "silent_h": 0.0,
+   "label_share": 0.651,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-09",
+   "events": 6384,
+   "silent_h": 3.63,
+   "label_share": 0.644,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-10",
+   "events": 10208,
+   "silent_h": 1.33,
+   "label_share": 0.732,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-11",
+   "events": 9962,
+   "silent_h": 1.55,
+   "label_share": 0.696,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-12",
+   "events": 8176,
+   "silent_h": 2.99,
+   "label_share": 0.479,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-13",
+   "events": 7537,
+   "silent_h": 7.54,
+   "label_share": 0.529,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-14",
+   "events": 6353,
+   "silent_h": 4.16,
+   "label_share": 0.512,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-15",
+   "events": 4656,
+   "silent_h": 8.5,
+   "label_share": 0.531,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-16",
+   "events": 350,
+   "silent_h": 23.12,
+   "label_share": 0.996,
+   "usable": false,
+   "reasons": [
+    "few_events",
+    "label_share",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2009-10-17",
+   "events": 5124,
+   "silent_h": 6.03,
+   "label_share": 0.642,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-18",
+   "events": 9631,
+   "silent_h": 5.34,
+   "label_share": 0.574,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-19",
+   "events": 6476,
+   "silent_h": 3.03,
+   "label_share": 0.784,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-20",
+   "events": 7310,
+   "silent_h": 7.54,
+   "label_share": 0.616,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-21",
+   "events": 8918,
+   "silent_h": 5.52,
+   "label_share": 0.552,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-22",
+   "events": 5308,
+   "silent_h": 7.68,
+   "label_share": 0.504,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-23",
+   "events": 6571,
+   "silent_h": 2.66,
+   "label_share": 0.687,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-24",
+   "events": 4144,
+   "silent_h": 5.08,
+   "label_share": 0.528,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-25",
+   "events": 10114,
+   "silent_h": 1.2,
+   "label_share": 0.765,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-26",
+   "events": 9337,
+   "silent_h": 4.41,
+   "label_share": 0.654,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-27",
+   "events": 8853,
+   "silent_h": 0.0,
+   "label_share": 0.857,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-28",
+   "events": 10692,
+   "silent_h": 0.0,
+   "label_share": 0.784,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-29",
+   "events": 7884,
+   "silent_h": 7.86,
+   "label_share": 0.573,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-30",
+   "events": 5232,
+   "silent_h": 4.27,
+   "label_share": 0.667,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-10-31",
+   "events": 6322,
+   "silent_h": 5.76,
+   "label_share": 0.543,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-01",
+   "events": 14040,
+   "silent_h": 3.79,
+   "label_share": 0.575,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-02",
+   "events": 8260,
+   "silent_h": 2.4,
+   "label_share": 0.344,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-03",
+   "events": 10090,
+   "silent_h": 1.63,
+   "label_share": 0.632,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-04",
+   "events": 9076,
+   "silent_h": 0.0,
+   "label_share": 0.449,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-05",
+   "events": 7782,
+   "silent_h": 0.0,
+   "label_share": 0.748,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-06",
+   "events": 8047,
+   "silent_h": 0.0,
+   "label_share": 0.041,
+   "usable": false,
+   "reasons": [
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-11-07",
+   "events": 151,
+   "silent_h": 23.1,
+   "label_share": 0.993,
+   "usable": false,
+   "reasons": [
+    "few_events",
+    "label_share",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2009-11-08",
+   "events": 8358,
+   "silent_h": 1.05,
+   "label_share": 0.865,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-09",
+   "events": 7222,
+   "silent_h": 0.0,
+   "label_share": 0.822,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-10",
+   "events": 7569,
+   "silent_h": 0.0,
+   "label_share": 0.859,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-11",
+   "events": 8098,
+   "silent_h": 0.0,
+   "label_share": 0.363,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-12",
+   "events": 9599,
+   "silent_h": 0.0,
+   "label_share": 0.793,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-13",
+   "events": 6340,
+   "silent_h": 0.0,
+   "label_share": 0.878,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-14",
+   "events": 8722,
+   "silent_h": 0.0,
+   "label_share": 0.708,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-15",
+   "events": 13349,
+   "silent_h": 0.0,
+   "label_share": 0.831,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-16",
+   "events": 9486,
+   "silent_h": 0.0,
+   "label_share": 0.715,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-17",
+   "events": 7316,
+   "silent_h": 0.0,
+   "label_share": 0.823,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-18",
+   "events": 7647,
+   "silent_h": 0.0,
+   "label_share": 0.94,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-19",
+   "events": 8649,
+   "silent_h": 0.0,
+   "label_share": 0.999,
+   "usable": false,
+   "reasons": [
+    "label_share"
+   ]
+  },
+  {
+   "date": "2009-11-20",
+   "events": 6377,
+   "silent_h": 0.0,
+   "label_share": 0.719,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-21",
+   "events": 8013,
+   "silent_h": 1.35,
+   "label_share": 0.786,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-22",
+   "events": 9253,
+   "silent_h": 0.0,
+   "label_share": 0.906,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-23",
+   "events": 5000,
+   "silent_h": 0.0,
+   "label_share": 0.957,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-24",
+   "events": 7881,
+   "silent_h": 0.0,
+   "label_share": 0.787,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-25",
+   "events": 7052,
+   "silent_h": 1.18,
+   "label_share": 0.795,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-26",
+   "events": 7664,
+   "silent_h": 0.0,
+   "label_share": 0.546,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-27",
+   "events": 5864,
+   "silent_h": 1.1,
+   "label_share": 0.502,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-28",
+   "events": 8021,
+   "silent_h": 5.06,
+   "label_share": 0.799,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-11-29",
+   "events": 7963,
+   "silent_h": 12.9,
+   "label_share": 0.925,
+   "usable": false,
+   "reasons": [
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2009-11-30",
+   "events": 8218,
+   "silent_h": 0.0,
+   "label_share": 0.883,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-01",
+   "events": 7074,
+   "silent_h": 1.13,
+   "label_share": 0.861,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-02",
+   "events": 1058,
+   "silent_h": 14.66,
+   "label_share": 0.99,
+   "usable": false,
+   "reasons": [
+    "few_events",
+    "label_share",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2009-12-03",
+   "events": 6772,
+   "silent_h": 1.44,
+   "label_share": 0.875,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-04",
+   "events": 5006,
+   "silent_h": 1.55,
+   "label_share": 0.881,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-05",
+   "events": 9276,
+   "silent_h": 1.1,
+   "label_share": 0.914,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-06",
+   "events": 7038,
+   "silent_h": 3.5,
+   "label_share": 0.758,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-07",
+   "events": 6188,
+   "silent_h": 1.01,
+   "label_share": 0.943,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-08",
+   "events": 6424,
+   "silent_h": 1.16,
+   "label_share": 0.943,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-09",
+   "events": 4625,
+   "silent_h": 2.64,
+   "label_share": 0.879,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-10",
+   "events": 7955,
+   "silent_h": 1.77,
+   "label_share": 0.901,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-11",
+   "events": 5384,
+   "silent_h": 1.65,
+   "label_share": 0.891,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-12",
+   "events": 7358,
+   "silent_h": 5.14,
+   "label_share": 0.692,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-13",
+   "events": 12196,
+   "silent_h": 1.02,
+   "label_share": 0.854,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-14",
+   "events": 5591,
+   "silent_h": 1.69,
+   "label_share": 0.842,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-15",
+   "events": 6596,
+   "silent_h": 1.1,
+   "label_share": 0.93,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-16",
+   "events": 5954,
+   "silent_h": 1.53,
+   "label_share": 0.856,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-17",
+   "events": 5298,
+   "silent_h": 1.52,
+   "label_share": 0.823,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-18",
+   "events": 5118,
+   "silent_h": 2.22,
+   "label_share": 0.79,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-19",
+   "events": 6238,
+   "silent_h": 2.78,
+   "label_share": 0.793,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-20",
+   "events": 8124,
+   "silent_h": 0.0,
+   "label_share": 0.909,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-21",
+   "events": 6012,
+   "silent_h": 1.11,
+   "label_share": 0.879,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-22",
+   "events": 6901,
+   "silent_h": 1.19,
+   "label_share": 0.879,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-23",
+   "events": 5945,
+   "silent_h": 1.05,
+   "label_share": 0.758,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-24",
+   "events": 8902,
+   "silent_h": 4.7,
+   "label_share": 0.629,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-25",
+   "events": 7292,
+   "silent_h": 3.06,
+   "label_share": 0.713,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-26",
+   "events": 11404,
+   "silent_h": 3.21,
+   "label_share": 0.689,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-27",
+   "events": 7942,
+   "silent_h": 1.03,
+   "label_share": 0.765,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-28",
+   "events": 7692,
+   "silent_h": 2.18,
+   "label_share": 0.784,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-29",
+   "events": 6839,
+   "silent_h": 1.13,
+   "label_share": 0.921,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-30",
+   "events": 6912,
+   "silent_h": 0.0,
+   "label_share": 0.941,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2009-12-31",
+   "events": 6822,
+   "silent_h": 0.0,
+   "label_share": 0.843,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-01-01",
+   "events": 12238,
+   "silent_h": 3.82,
+   "label_share": 0.635,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-01-02",
+   "events": 6744,
+   "silent_h": 1.93,
+   "label_share": 0.815,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-01-03",
+   "events": 12516,
+   "silent_h": 0.0,
+   "label_share": 0.7,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-01-04",
+   "events": 7107,
+   "silent_h": 1.12,
+   "label_share": 0.936,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-01-05",
+   "events": 8799,
+   "silent_h": 0.0,
+   "label_share": 0.907,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-01-06",
+   "events": 5508,
+   "silent_h": 3.81,
+   "label_share": 0.783,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-07",
+   "events": 7419,
+   "silent_h": 1.15,
+   "label_share": 0.592,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-08",
+   "events": 6681,
+   "silent_h": 0.0,
+   "label_share": 0.786,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-09",
+   "events": 5449,
+   "silent_h": 0.0,
+   "label_share": 0.68,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-10",
+   "events": 6991,
+   "silent_h": 1.18,
+   "label_share": 0.66,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-11",
+   "events": 6861,
+   "silent_h": 0.0,
+   "label_share": 0.676,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-12",
+   "events": 7161,
+   "silent_h": 2.11,
+   "label_share": 0.728,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-13",
+   "events": 4735,
+   "silent_h": 1.43,
+   "label_share": 0.482,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-14",
+   "events": 6328,
+   "silent_h": 1.17,
+   "label_share": 0.545,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-15",
+   "events": 12734,
+   "silent_h": 0.0,
+   "label_share": 0.834,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-16",
+   "events": 13625,
+   "silent_h": 1.61,
+   "label_share": 0.796,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-17",
+   "events": 8015,
+   "silent_h": 0.0,
+   "label_share": 0.816,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-18",
+   "events": 8282,
+   "silent_h": 1.89,
+   "label_share": 0.739,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-19",
+   "events": 7397,
+   "silent_h": 3.44,
+   "label_share": 0.754,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-20",
+   "events": 5874,
+   "silent_h": 8.62,
+   "label_share": 0.603,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-21",
+   "events": 38,
+   "silent_h": 23.14,
+   "label_share": 1.0,
+   "usable": false,
+   "reasons": [
+    "few_events",
+    "label_share",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2010-02-22",
+   "events": 11540,
+   "silent_h": 1.28,
+   "label_share": 1.0,
+   "usable": false,
+   "reasons": [
+    "label_share"
+   ]
+  },
+  {
+   "date": "2010-02-23",
+   "events": 8750,
+   "silent_h": 1.69,
+   "label_share": 0.79,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-24",
+   "events": 8878,
+   "silent_h": 0.0,
+   "label_share": 0.858,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-25",
+   "events": 6180,
+   "silent_h": 1.34,
+   "label_share": 0.806,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-26",
+   "events": 8538,
+   "silent_h": 2.42,
+   "label_share": 1.0,
+   "usable": false,
+   "reasons": [
+    "label_share"
+   ]
+  },
+  {
+   "date": "2010-02-27",
+   "events": 13724,
+   "silent_h": 2.65,
+   "label_share": 0.876,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-02-28",
+   "events": 12738,
+   "silent_h": 1.59,
+   "label_share": 0.763,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-01",
+   "events": 9758,
+   "silent_h": 1.74,
+   "label_share": 0.78,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-02",
+   "events": 7942,
+   "silent_h": 0.0,
+   "label_share": 0.897,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-03",
+   "events": 8566,
+   "silent_h": 0.0,
+   "label_share": 0.875,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-04",
+   "events": 9210,
+   "silent_h": 1.51,
+   "label_share": 0.828,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-05",
+   "events": 8294,
+   "silent_h": 0.0,
+   "label_share": 0.85,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-06",
+   "events": 7754,
+   "silent_h": 1.09,
+   "label_share": 0.84,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-07",
+   "events": 8542,
+   "silent_h": 0.0,
+   "label_share": 0.873,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-08",
+   "events": 7486,
+   "silent_h": 1.12,
+   "label_share": 0.482,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-09",
+   "events": 8262,
+   "silent_h": 0.0,
+   "label_share": 0.925,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-10",
+   "events": 7834,
+   "silent_h": 1.22,
+   "label_share": 0.811,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-11",
+   "events": 7089,
+   "silent_h": 1.44,
+   "label_share": 0.87,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-12",
+   "events": 3025,
+   "silent_h": 4.73,
+   "label_share": 0.795,
+   "usable": true,
+   "reasons": []
+  },
+  {
+   "date": "2010-03-13",
+   "events": 526,
+   "silent_h": 12.41,
+   "label_share": 0.432,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2010-03-14",
+   "events": 304,
+   "silent_h": 12.12,
+   "label_share": 0.003,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events",
+    "label_share",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2010-03-15",
+   "events": 806,
+   "silent_h": 8.42,
+   "label_share": 0.166,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2010-03-16",
+   "events": 121,
+   "silent_h": 1.35,
+   "label_share": 1.0,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events",
+    "label_share"
+   ]
+  },
+  {
+   "date": "2010-03-17",
+   "events": 1134,
+   "silent_h": 2.02,
+   "label_share": 0.614,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events"
+   ]
+  },
+  {
+   "date": "2010-03-18",
+   "events": 9664,
+   "silent_h": 1.77,
+   "label_share": 0.47,
+   "usable": false,
+   "reasons": [
+    "outside_period"
+   ]
+  },
+  {
+   "date": "2010-03-19",
+   "events": 1504,
+   "silent_h": 10.19,
+   "label_share": 0.695,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events"
+   ]
+  },
+  {
+   "date": "2010-03-21",
+   "events": 490,
+   "silent_h": 18.99,
+   "label_share": 0.8,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2010-03-22",
+   "events": 2,
+   "silent_h": 23.96,
+   "label_share": 0.0,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events",
+    "label_share",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2010-03-23",
+   "events": 1850,
+   "silent_h": 18.25,
+   "label_share": 0.038,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events",
+    "label_share",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2010-03-25",
+   "events": 502,
+   "silent_h": 16.95,
+   "label_share": 0.054,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events",
+    "label_share",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2010-03-26",
+   "events": 2956,
+   "silent_h": 5.56,
+   "label_share": 0.375,
+   "usable": false,
+   "reasons": [
+    "outside_period"
+   ]
+  },
+  {
+   "date": "2010-03-27",
+   "events": 324,
+   "silent_h": 18.77,
+   "label_share": 0.005,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events",
+    "label_share",
+    "silent_stretch"
+   ]
+  },
+  {
+   "date": "2010-03-28",
+   "events": 604,
+   "silent_h": 16.57,
+   "label_share": 0.011,
+   "usable": false,
+   "reasons": [
+    "outside_period",
+    "few_events",
+    "label_share",
+    "silent_stretch"
+   ]
+  }
+ ]
+}

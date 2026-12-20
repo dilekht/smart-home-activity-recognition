@@ -1,0 +1,685 @@
+{
+ "per_class_duration": {
+  "Bathing": {
+   "n": 556,
+   "median_s": 73.50736618041992,
+   "p90_s": 458.00173568725586,
+   "max_h": 23.55,
+   "n_over_3h": 2,
+   "hours_in_intervals_over_3h": 38.4,
+   "longest": [
+    [
+     23.55,
+     "2009-11-19",
+     "Bathing"
+    ],
+    [
+     14.82,
+     "2009-12-02",
+     "Bathing"
+    ],
+    [
+     0.6,
+     "2010-02-12",
+     "Bathing"
+    ],
+    [
+     0.55,
+     "2009-10-07",
+     "Bathing"
+    ]
+   ]
+  },
+  "Bed_Toilet_Transition": {
+   "n": 153,
+   "median_s": 74.0280532836914,
+   "p90_s": 153.63652954101565,
+   "max_h": 0.22,
+   "n_over_3h": 0,
+   "hours_in_intervals_over_3h": 0.0,
+   "longest": [
+    [
+     0.22,
+     "2009-12-08",
+     "Bed_Toilet_Transition"
+    ],
+    [
+     0.13,
+     "2009-10-10",
+     "Bed_Toilet_Transition"
+    ],
+    [
+     0.08,
+     "2009-11-09",
+     "Bed_Toilet_Transition"
+    ],
+    [
+     0.07,
+     "2010-01-04",
+     "Bed_Toilet_Transition"
+    ]
+   ]
+  },
+  "Cook_Breakfast": {
+   "n": 80,
+   "median_s": 1034.227310180664,
+   "p90_s": 1803.4595024108896,
+   "max_h": 0.84,
+   "n_over_3h": 0,
+   "hours_in_intervals_over_3h": 0.0,
+   "longest": [
+    [
+     0.84,
+     "2009-05-25",
+     "Cook_Breakfast"
+    ],
+    [
+     0.63,
+     "2009-06-11",
+     "Cook_Breakfast"
+    ],
+    [
+     0.61,
+     "2009-05-19",
+     "Cook_Breakfast"
+    ],
+    [
+     0.56,
+     "2009-04-20",
+     "Cook_Breakfast"
+    ]
+   ]
+  },
+  "Cook_Lunch": {
+   "n": 71,
+   "median_s": 771.8037643432617,
+   "p90_s": 1317.922721862793,
+   "max_h": 0.72,
+   "n_over_3h": 0,
+   "hours_in_intervals_over_3h": 0.0,
+   "longest": [
+    [
+     0.72,
+     "2009-05-13",
+     "Cook_Lunch"
+    ],
+    [
+     0.62,
+     "2009-06-16",
+     "Cook_Lunch"
+    ],
+    [
+     0.44,
+     "2009-04-06",
+     "Cook_Lunch"
+    ],
+    [
+     0.43,
+     "2009-07-27",
+     "Cook_Lunch"
+    ]
+   ]
+  },
+  "Eat_Breakfast": {
+   "n": 113,
+   "median_s": 625.0316162109375,
+   "p90_s": 1500.7187438964843,
+   "max_h": 0.82,
+   "n_over_3h": 0,
+   "hours_in_intervals_over_3h": 0.0,
+   "longest": [
+    [
+     0.82,
+     "2009-05-08",
+     "R1_Eat_Breakfast"
+    ],
+    [
+     0.82,
+     "2009-05-05",
+     "R1_Eat_Breakfast"
+    ],
+    [
+     0.73,
+     "2009-05-13",
+     "R1_Eat_Breakfast"
+    ],
+    [
+     0.69,
+     "2009-07-10",
+     "R2_Eat_Breakfast"
+    ]
+   ]
+  },
+  "Eating": {
+   "n": 625,
+   "median_s": 160.9667205810547,
+   "p90_s": 1026.8383926391602,
+   "max_h": 3.1,
+   "n_over_3h": 1,
+   "hours_in_intervals_over_3h": 3.1,
+   "longest": [
+    [
+     3.1,
+     "2009-10-19",
+     "Eating"
+    ],
+    [
+     1.08,
+     "2009-09-25",
+     "Eating"
+    ],
+    [
+     1.05,
+     "2009-11-22",
+     "Eating"
+    ],
+    [
+     0.97,
+     "2009-11-23",
+     "Eating"
+    ]
+   ]
+  },
+  "Enter_Home": {
+   "n": 187,
+   "median_s": 2.003997802734375,
+   "p90_s": 238.27505340576178,
+   "max_h": 63.84,
+   "n_over_3h": 5,
+   "hours_in_intervals_over_3h": 211.7,
+   "longest": [
+    [
+     63.84,
+     "2010-02-20",
+     "Enter_Home"
+    ],
+    [
+     48.33,
+     "2010-03-19",
+     "Enter_Home"
+    ],
+    [
+     42.57,
+     "2010-02-25",
+     "Enter_Home"
+    ],
+    [
+     41.88,
+     "2010-03-15",
+     "Enter_Home"
+    ]
+   ]
+  },
+  "Group_Meeting": {
+   "n": 11,
+   "median_s": 9387.066734313965,
+   "p90_s": 12978.50626373291,
+   "max_h": 3.63,
+   "n_over_3h": 3,
+   "hours_in_intervals_over_3h": 10.7,
+   "longest": [
+    [
+     3.63,
+     "2009-06-22",
+     "Group_Meeting"
+    ],
+    [
+     3.61,
+     "2009-06-29",
+     "Group_Meeting"
+    ],
+    [
+     3.46,
+     "2009-05-25",
+     "Group_Meeting"
+    ],
+    [
+     2.9,
+     "2009-07-20",
+     "Group_Meeting"
+    ]
+   ]
+  },
+  "Leave_Home": {
+   "n": 192,
+   "median_s": 5.008029937744141,
+   "p90_s": 121.25547027587892,
+   "max_h": 22.61,
+   "n_over_3h": 1,
+   "hours_in_intervals_over_3h": 22.6,
+   "longest": [
+    [
+     22.61,
+     "2010-03-18",
+     "Leave_Home"
+    ],
+    [
+     0.37,
+     "2009-10-12",
+     "Leave_Home"
+    ],
+    [
+     0.24,
+     "2009-05-05",
+     "Leave_Home"
+    ],
+    [
+     0.14,
+     "2009-09-26",
+     "Leave_Home"
+    ]
+   ]
+  },
+  "Meal_Preparation": {
+   "n": 1791,
+   "median_s": 61.99903106689453,
+   "p90_s": 333.998046875,
+   "max_h": 18.05,
+   "n_over_3h": 1,
+   "hours_in_intervals_over_3h": 18.0,
+   "longest": [
+    [
+     18.05,
+     "2009-11-28",
+     "Meal_Preparation"
+    ],
+    [
+     1.21,
+     "2009-10-01",
+     "Meal_Preparation"
+    ],
+    [
+     0.78,
+     "2009-09-29",
+     "Meal_Preparation"
+    ],
+    [
+     0.51,
+     "2009-09-26",
+     "Meal_Preparation"
+    ]
+   ]
+  },
+  "Personal_Hygiene": {
+   "n": 1312,
+   "median_s": 52.983001708984375,
+   "p90_s": 307.5964332580567,
+   "max_h": 0.65,
+   "n_over_3h": 0,
+   "hours_in_intervals_over_3h": 0.0,
+   "longest": [
+    [
+     0.65,
+     "2009-10-04",
+     "Personal_Hygiene"
+    ],
+    [
+     0.59,
+     "2010-02-26",
+     "Personal_Hygiene"
+    ],
+    [
+     0.54,
+     "2009-10-04",
+     "Personal_Hygiene"
+    ],
+    [
+     0.54,
+     "2009-10-08",
+     "Personal_Hygiene"
+    ]
+   ]
+  },
+  "Sleeping_in_Bed": {
+   "n": 268,
+   "median_s": 31805.73818206787,
+   "p90_s": 40381.005648803715,
+   "max_h": 34.38,
+   "n_over_3h": 261,
+   "hours_in_intervals_over_3h": 2505.7,
+   "longest": [
+    [
+     34.38,
+     "2010-02-20",
+     "R2_Sleeping_in_Bed"
+    ],
+    [
+     34.38,
+     "2010-02-20",
+     "R1_Sleeping_in_Bed"
+    ],
+    [
+     33.22,
+     "2009-10-16",
+     "R1_Sleeping_in_Bed"
+    ],
+    [
+     33.22,
+     "2009-10-16",
+     "R2_Sleeping_in_Bed"
+    ]
+   ]
+  },
+  "Snack": {
+   "n": 491,
+   "median_s": 219.98270416259766,
+   "p90_s": 1440.695541381836,
+   "max_h": 5.94,
+   "n_over_3h": 1,
+   "hours_in_intervals_over_3h": 5.9,
+   "longest": [
+    [
+     5.94,
+     "2009-05-04",
+     "R1_Snack"
+    ],
+    [
+     1.79,
+     "2009-04-20",
+     "R1_Snack"
+    ],
+    [
+     1.11,
+     "2009-04-21",
+     "R1_Snack"
+    ],
+    [
+     0.91,
+     "2009-05-12",
+     "R1_Snack"
+    ]
+   ]
+  },
+  "Wash_Dishes": {
+   "n": 268,
+   "median_s": 109.01731872558594,
+   "p90_s": 1064.8003051757812,
+   "max_h": 0.93,
+   "n_over_3h": 0,
+   "hours_in_intervals_over_3h": 0.0,
+   "longest": [
+    [
+     0.93,
+     "2009-05-19",
+     "Wash_Dishes"
+    ],
+    [
+     0.72,
+     "2009-05-20",
+     "Wash_Dishes"
+    ],
+    [
+     0.62,
+     "2009-06-16",
+     "Wash_Dishes"
+    ],
+    [
+     0.59,
+     "2009-05-22",
+     "Wash_Dishes"
+    ]
+   ]
+  },
+  "Watch_TV": {
+   "n": 2702,
+   "median_s": 98.8712043762207,
+   "p90_s": 1056.7605232238773,
+   "max_h": 3.03,
+   "n_over_3h": 1,
+   "hours_in_intervals_over_3h": 3.0,
+   "longest": [
+    [
+     3.03,
+     "2009-05-20",
+     "Watch_TV"
+    ],
+    [
+     2.81,
+     "2009-10-17",
+     "Watch_TV"
+    ],
+    [
+     2.75,
+     "2009-10-30",
+     "Watch_TV"
+    ],
+    [
+     2.62,
+     "2009-06-29",
+     "Watch_TV"
+    ]
+   ]
+  },
+  "Work_Bedroom_1": {
+   "n": 1174,
+   "median_s": 40.49124526977539,
+   "p90_s": 1263.7082656860362,
+   "max_h": 3.89,
+   "n_over_3h": 5,
+   "hours_in_intervals_over_3h": 16.9,
+   "longest": [
+    [
+     3.89,
+     "2009-12-08",
+     "Work_Bedroom_1"
+    ],
+    [
+     3.42,
+     "2009-12-03",
+     "Work_Bedroom_1"
+    ],
+    [
+     3.28,
+     "2009-12-07",
+     "Work_Bedroom_1"
+    ],
+    [
+     3.18,
+     "2009-12-11",
+     "Work_Bedroom_1"
+    ]
+   ]
+  },
+  "Work_Bedroom_2": {
+   "n": 1926,
+   "median_s": 69.00823593139648,
+   "p90_s": 1588.9722633361816,
+   "max_h": 7.59,
+   "n_over_3h": 2,
+   "hours_in_intervals_over_3h": 10.6,
+   "longest": [
+    [
+     7.59,
+     "2010-03-26",
+     "Work_Bedroom_2"
+    ],
+    [
+     3.02,
+     "2009-11-13",
+     "Work_Bedroom_2"
+    ],
+    [
+     2.89,
+     "2009-11-22",
+     "Work_Bedroom_2"
+    ],
+    [
+     2.82,
+     "2009-11-23",
+     "Work_Bedroom_2"
+    ]
+   ]
+  },
+  "Work_LivingRm": {
+   "n": 1016,
+   "median_s": 143.4439811706543,
+   "p90_s": 1633.0062217712402,
+   "max_h": 3.54,
+   "n_over_3h": 2,
+   "hours_in_intervals_over_3h": 6.6,
+   "longest": [
+    [
+     3.54,
+     "2010-01-04",
+     "Work_LivingRm"
+    ],
+    [
+     3.05,
+     "2009-12-15",
+     "Work_LivingRm"
+    ],
+    [
+     2.83,
+     "2009-12-21",
+     "Work_LivingRm"
+    ],
+    [
+     2.65,
+     "2009-12-23",
+     "Work_LivingRm"
+    ]
+   ]
+  },
+  "Work_Table": {
+   "n": 1191,
+   "median_s": 42.05097961425781,
+   "p90_s": 282.0008544921875,
+   "max_h": 1.42,
+   "n_over_3h": 0,
+   "hours_in_intervals_over_3h": 0.0,
+   "longest": [
+    [
+     1.42,
+     "2009-09-26",
+     "Work_Table"
+    ],
+    [
+     1.13,
+     "2009-10-07",
+     "Work_Table"
+    ],
+    [
+     0.98,
+     "2009-09-30",
+     "Work_Table"
+    ],
+    [
+     0.83,
+     "2009-09-30",
+     "Work_Table"
+    ]
+   ]
+  },
+  "Yoga": {
+   "n": 24,
+   "median_s": 370.02153396606445,
+   "p90_s": 2381.756163024902,
+   "max_h": 0.92,
+   "n_over_3h": 0,
+   "hours_in_intervals_over_3h": 0.0,
+   "longest": [
+    [
+     0.92,
+     "2009-09-29",
+     "Yoga"
+    ],
+    [
+     0.88,
+     "2009-10-20",
+     "Yoga"
+    ],
+    [
+     0.69,
+     "2009-10-06",
+     "Yoga"
+    ],
+    [
+     0.59,
+     "2009-11-03",
+     "Yoga"
+    ]
+   ]
+  }
+ },
+ "rules": {
+  "latest_start_wins": {
+   "test_persistence": 0.997484,
+   "test_transitions": 6739,
+   "test_seconds": {
+    "Other": 638450,
+    "Bathing": 15763,
+    "Bed_Toilet_Transition": 2403,
+    "Eating": 43681,
+    "Enter_Home": 40932,
+    "Leave_Home": 98,
+    "Meal_Preparation": 69702,
+    "Personal_Hygiene": 42738,
+    "Sleeping_in_Bed": 1058307,
+    "Wash_Dishes": 5992,
+    "Watch_TV": 139306,
+    "Work_Bedroom_1": 353078,
+    "Work_Bedroom_2": 88007,
+    "Work_LivingRm": 154005,
+    "Work_Table": 25938
+   },
+   "train_seconds": {
+    "Other": 2223899,
+    "Bathing": 71089,
+    "Bed_Toilet_Transition": 11797,
+    "Eating": 185088,
+    "Enter_Home": 120,
+    "Leave_Home": 2238,
+    "Meal_Preparation": 166926,
+    "Personal_Hygiene": 121055,
+    "Sleeping_in_Bed": 3194537,
+    "Wash_Dishes": 16292,
+    "Watch_TV": 600041,
+    "Work_Bedroom_1": 262022,
+    "Work_Bedroom_2": 867881,
+    "Work_LivingRm": 418264,
+    "Work_Table": 133446,
+    "Yoga": 19705
+   }
+  },
+  "shortest_interval_wins": {
+   "test_persistence": 0.997484,
+   "test_transitions": 6739,
+   "test_seconds": {
+    "Other": 638450,
+    "Bathing": 15292,
+    "Bed_Toilet_Transition": 2403,
+    "Eating": 43681,
+    "Enter_Home": 40932,
+    "Leave_Home": 98,
+    "Meal_Preparation": 69663,
+    "Personal_Hygiene": 43837,
+    "Sleeping_in_Bed": 1058307,
+    "Wash_Dishes": 6026,
+    "Watch_TV": 139345,
+    "Work_Bedroom_1": 353385,
+    "Work_Bedroom_2": 87008,
+    "Work_LivingRm": 154061,
+    "Work_Table": 25912
+   },
+   "train_seconds": {
+    "Other": 2223899,
+    "Bathing": 70267,
+    "Bed_Toilet_Transition": 11797,
+    "Eating": 185043,
+    "Enter_Home": 120,
+    "Leave_Home": 2238,
+    "Meal_Preparation": 166944,
+    "Personal_Hygiene": 122433,
+    "Sleeping_in_Bed": 3191980,
+    "Wash_Dishes": 16263,
+    "Watch_TV": 600525,
+    "Work_Bedroom_1": 263182,
+    "Work_Bedroom_2": 868653,
+    "Work_LivingRm": 418134,
+    "Work_Table": 133217,
+    "Yoga": 19705
+   }
+  }
+ },
+ "rule_agreement_share_of_usable_seconds": 0.9985
+}
