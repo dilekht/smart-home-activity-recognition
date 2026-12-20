@@ -1,0 +1,1201 @@
+{
+ "A": {
+  "files": 30,
+  "days": [
+   {
+    "file": "DAY_1.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 20.71875,
+    "R1_transitions": 34,
+    "R2_transitions": 24,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 15,
+    "R2_distinct": 13
+   },
+   {
+    "file": "DAY_2.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 30.388888888888886,
+    "R1_transitions": 40,
+    "R2_transitions": 0,
+    "R1_constant_day": false,
+    "R2_constant_day": true,
+    "R1_distinct": 17,
+    "R2_distinct": 1
+   },
+   {
+    "file": "DAY_3.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 12.947916666666668,
+    "R1_transitions": 46,
+    "R2_transitions": 18,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 19,
+    "R2_distinct": 11
+   },
+   {
+    "file": "DAY_4.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 9.909722222222223,
+    "R1_transitions": 48,
+    "R2_transitions": 17,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 18,
+    "R2_distinct": 12
+   },
+   {
+    "file": "DAY_5.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 18.618055555555554,
+    "R1_transitions": 45,
+    "R2_transitions": 23,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 21,
+    "R2_distinct": 14
+   },
+   {
+    "file": "DAY_6.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 17.91898148148148,
+    "R1_transitions": 46,
+    "R2_transitions": 37,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 21,
+    "R2_distinct": 18
+   },
+   {
+    "file": "DAY_7.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 22.60185185185185,
+    "R1_transitions": 55,
+    "R2_transitions": 44,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 17,
+    "R2_distinct": 17
+   },
+   {
+    "file": "DAY_8.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 13.217592592592592,
+    "R1_transitions": 43,
+    "R2_transitions": 40,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 18,
+    "R2_distinct": 18
+   },
+   {
+    "file": "DAY_9.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 11.424768518518519,
+    "R1_transitions": 52,
+    "R2_transitions": 49,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 19,
+    "R2_distinct": 18
+   },
+   {
+    "file": "DAY_10.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 32.708333333333336,
+    "R1_transitions": 41,
+    "R2_transitions": 29,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 18,
+    "R2_distinct": 13
+   },
+   {
+    "file": "DAY_11.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 24.752314814814817,
+    "R1_transitions": 36,
+    "R2_transitions": 30,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 18,
+    "R2_distinct": 17
+   },
+   {
+    "file": "DAY_12.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 9.060185185185185,
+    "R1_transitions": 44,
+    "R2_transitions": 28,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 21,
+    "R2_distinct": 15
+   },
+   {
+    "file": "DAY_13.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 23.260416666666668,
+    "R1_transitions": 47,
+    "R2_transitions": 18,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 17,
+    "R2_distinct": 13
+   },
+   {
+    "file": "DAY_14.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 26.288194444444446,
+    "R1_transitions": 53,
+    "R2_transitions": 16,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 18,
+    "R2_distinct": 12
+   },
+   {
+    "file": "DAY_15.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 22.074074074074073,
+    "R1_transitions": 48,
+    "R2_transitions": 22,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 18,
+    "R2_distinct": 12
+   },
+   {
+    "file": "DAY_16.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 18.708333333333332,
+    "R1_transitions": 40,
+    "R2_transitions": 37,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 18,
+    "R2_distinct": 14
+   },
+   {
+    "file": "DAY_17.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 9.34375,
+    "R1_transitions": 40,
+    "R2_transitions": 17,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 21,
+    "R2_distinct": 13
+   },
+   {
+    "file": "DAY_18.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 8.87962962962963,
+    "R1_transitions": 40,
+    "R2_transitions": 21,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 18,
+    "R2_distinct": 11
+   },
+   {
+    "file": "DAY_19.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 17.344907407407405,
+    "R1_transitions": 52,
+    "R2_transitions": 29,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 19,
+    "R2_distinct": 15
+   },
+   {
+    "file": "DAY_20.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 24.872685185185187,
+    "R1_transitions": 39,
+    "R2_transitions": 23,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 18,
+    "R2_distinct": 14
+   },
+   {
+    "file": "DAY_21.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 19.77662037037037,
+    "R1_transitions": 49,
+    "R2_transitions": 32,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 18,
+    "R2_distinct": 14
+   },
+   {
+    "file": "DAY_22.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 40.52546296296296,
+    "R1_transitions": 28,
+    "R2_transitions": 32,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 14,
+    "R2_distinct": 14
+   },
+   {
+    "file": "DAY_23.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 10.556712962962964,
+    "R1_transitions": 43,
+    "R2_transitions": 71,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 17,
+    "R2_distinct": 15
+   },
+   {
+    "file": "DAY_24.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 28.682870370370374,
+    "R1_transitions": 40,
+    "R2_transitions": 23,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 18,
+    "R2_distinct": 14
+   },
+   {
+    "file": "DAY_25.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 22.372685185185183,
+    "R1_transitions": 40,
+    "R2_transitions": 29,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 20,
+    "R2_distinct": 14
+   },
+   {
+    "file": "DAY_26.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 9.621527777777777,
+    "R1_transitions": 52,
+    "R2_transitions": 32,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 17,
+    "R2_distinct": 15
+   },
+   {
+    "file": "DAY_27.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 43.883101851851855,
+    "R1_transitions": 26,
+    "R2_transitions": 18,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 14,
+    "R2_distinct": 11
+   },
+   {
+    "file": "DAY_28.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 23.43865740740741,
+    "R1_transitions": 39,
+    "R2_transitions": 27,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 17,
+    "R2_distinct": 13
+   },
+   {
+    "file": "DAY_29.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 22.65740740740741,
+    "R1_transitions": 37,
+    "R2_transitions": 0,
+    "R1_constant_day": false,
+    "R2_constant_day": true,
+    "R1_distinct": 17,
+    "R2_distinct": 1
+   },
+   {
+    "file": "DAY_30.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 28.532407407407405,
+    "R1_transitions": 39,
+    "R2_transitions": 0,
+    "R1_constant_day": false,
+    "R2_constant_day": true,
+    "R1_distinct": 17,
+    "R2_distinct": 1
+   }
+  ],
+  "flow": {
+   "raw_rows": 2592000,
+   "burn_in_dropped": 300,
+   "train_rows": 1900500,
+   "test_rows": 691200,
+   "train_days": "1..22",
+   "test_days": "23..30",
+   "R1": {
+    "classes_train": 26,
+    "classes_test": 24,
+    "test_classes_unseen_in_train": [],
+    "test_rows_in_unseen_classes": 0,
+    "test_transitions": 323
+   },
+   "R2": {
+    "classes_train": 23,
+    "classes_test": 18,
+    "test_classes_unseen_in_train": [],
+    "test_rows_in_unseen_classes": 0,
+    "test_transitions": 205
+   }
+  }
+ },
+ "B": {
+  "files": 30,
+  "days": [
+   {
+    "file": "DAY_1.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 25,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 2.1817129629629632,
+    "R1_transitions": 30,
+    "R2_transitions": 18,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 12,
+    "R2_distinct": 11
+   },
+   {
+    "file": "DAY_2.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 45.677083333333336,
+    "R1_transitions": 20,
+    "R2_transitions": 20,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 10,
+    "R2_distinct": 12
+   },
+   {
+    "file": "DAY_3.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 63.1712962962963,
+    "R1_transitions": 16,
+    "R2_transitions": 13,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 10,
+    "R2_distinct": 7
+   },
+   {
+    "file": "DAY_4.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 52.43518518518518,
+    "R1_transitions": 23,
+    "R2_transitions": 20,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 14,
+    "R2_distinct": 13
+   },
+   {
+    "file": "DAY_5.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 56.92013888888889,
+    "R1_transitions": 11,
+    "R2_transitions": 13,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 8,
+    "R2_distinct": 9
+   },
+   {
+    "file": "DAY_6.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 63.945601851851855,
+    "R1_transitions": 12,
+    "R2_transitions": 13,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 12,
+    "R2_distinct": 9
+   },
+   {
+    "file": "DAY_7.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 46.916666666666664,
+    "R1_transitions": 24,
+    "R2_transitions": 14,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 12,
+    "R2_distinct": 8
+   },
+   {
+    "file": "DAY_8.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 68.29398148148148,
+    "R1_transitions": 25,
+    "R2_transitions": 4,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 9,
+    "R2_distinct": 5
+   },
+   {
+    "file": "DAY_9.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 50.83680555555555,
+    "R1_transitions": 20,
+    "R2_transitions": 19,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 11,
+    "R2_distinct": 10
+   },
+   {
+    "file": "DAY_10.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 50.17824074074074,
+    "R1_transitions": 20,
+    "R2_transitions": 18,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 13,
+    "R2_distinct": 12
+   },
+   {
+    "file": "DAY_11.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 46.09953703703704,
+    "R1_transitions": 17,
+    "R2_transitions": 14,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 11,
+    "R2_distinct": 10
+   },
+   {
+    "file": "DAY_12.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 58.254629629629626,
+    "R1_transitions": 19,
+    "R2_transitions": 13,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 13,
+    "R2_distinct": 8
+   },
+   {
+    "file": "DAY_13.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 61.19212962962963,
+    "R1_transitions": 19,
+    "R2_transitions": 16,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 10,
+    "R2_distinct": 9
+   },
+   {
+    "file": "DAY_14.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 37.56828703703704,
+    "R1_transitions": 12,
+    "R2_transitions": 16,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 6,
+    "R2_distinct": 6
+   },
+   {
+    "file": "DAY_15.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 58.813657407407405,
+    "R1_transitions": 15,
+    "R2_transitions": 17,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 7,
+    "R2_distinct": 9
+   },
+   {
+    "file": "DAY_16.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 16.39699074074074,
+    "R1_transitions": 34,
+    "R2_transitions": 7,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 15,
+    "R2_distinct": 8
+   },
+   {
+    "file": "DAY_17.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 6.22337962962963,
+    "R1_transitions": 29,
+    "R2_transitions": 26,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 12,
+    "R2_distinct": 11
+   },
+   {
+    "file": "DAY_18.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 44.11226851851852,
+    "R1_transitions": 19,
+    "R2_transitions": 9,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 12,
+    "R2_distinct": 8
+   },
+   {
+    "file": "DAY_19.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 36.69675925925926,
+    "R1_transitions": 21,
+    "R2_transitions": 10,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 14,
+    "R2_distinct": 8
+   },
+   {
+    "file": "DAY_20.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 52.112268518518526,
+    "R1_transitions": 21,
+    "R2_transitions": 0,
+    "R1_constant_day": false,
+    "R2_constant_day": true,
+    "R1_distinct": 12,
+    "R2_distinct": 1
+   },
+   {
+    "file": "DAY_21.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 13.274305555555554,
+    "R1_transitions": 31,
+    "R2_transitions": 0,
+    "R1_constant_day": false,
+    "R2_constant_day": true,
+    "R1_distinct": 14,
+    "R2_distinct": 1
+   },
+   {
+    "file": "DAY_22.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 14.020833333333332,
+    "R1_transitions": 36,
+    "R2_transitions": 0,
+    "R1_constant_day": false,
+    "R2_constant_day": true,
+    "R1_distinct": 17,
+    "R2_distinct": 1
+   },
+   {
+    "file": "DAY_23.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 58.758101851851855,
+    "R1_transitions": 19,
+    "R2_transitions": 6,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 10,
+    "R2_distinct": 6
+   },
+   {
+    "file": "DAY_24.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 4.925925925925926,
+    "R1_transitions": 28,
+    "R2_transitions": 15,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 15,
+    "R2_distinct": 10
+   },
+   {
+    "file": "DAY_25.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 53.98032407407407,
+    "R1_transitions": 13,
+    "R2_transitions": 11,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 8,
+    "R2_distinct": 8
+   },
+   {
+    "file": "DAY_26.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 52.66087962962963,
+    "R1_transitions": 14,
+    "R2_transitions": 15,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 9,
+    "R2_distinct": 8
+   },
+   {
+    "file": "DAY_27.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 48.9375,
+    "R1_transitions": 18,
+    "R2_transitions": 11,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 13,
+    "R2_distinct": 8
+   },
+   {
+    "file": "DAY_28.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 25.197916666666664,
+    "R1_transitions": 33,
+    "R2_transitions": 14,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 17,
+    "R2_distinct": 9
+   },
+   {
+    "file": "DAY_29.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 81.22685185185186,
+    "R1_transitions": 13,
+    "R2_transitions": 12,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 8,
+    "R2_distinct": 7
+   },
+   {
+    "file": "DAY_30.txt",
+    "rows": 86400,
+    "cols": 22,
+    "sensor_values": [
+     0,
+     1
+    ],
+    "label_min": 1,
+    "label_max": 27,
+    "zero_labels": 0,
+    "all_zero_sensor_rows_pct": 52.13773148148149,
+    "R1_transitions": 24,
+    "R2_transitions": 15,
+    "R1_constant_day": false,
+    "R2_constant_day": false,
+    "R1_distinct": 12,
+    "R2_distinct": 9
+   }
+  ],
+  "flow": {
+   "raw_rows": 2592000,
+   "burn_in_dropped": 300,
+   "train_rows": 1900500,
+   "test_rows": 691200,
+   "train_days": "1..22",
+   "test_days": "23..30",
+   "R1": {
+    "classes_train": 22,
+    "classes_test": 23,
+    "test_classes_unseen_in_train": [
+     23,
+     24
+    ],
+    "test_rows_in_unseen_classes": 3087,
+    "test_transitions": 162
+   },
+   "R2": {
+    "classes_train": 19,
+    "classes_test": 15,
+    "test_classes_unseen_in_train": [
+     22
+    ],
+    "test_rows_in_unseen_classes": 148,
+    "test_transitions": 99
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+# never commit raw data or caches
+House A/
+House B/
+*.rar
+*.zip
+cache*/
+*.npy
+__pycache__/
+MuRAL/
+data/
